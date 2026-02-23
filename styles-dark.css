@@ -1,0 +1,15 @@
+:root{ --bg:#0b1220; --card:#0f1724; --accent:#7c3aed; --muted:#9ca3af; --text:#e6eef8 }
+body{background:var(--bg)}
+.app{background:var(--card);color:var(--text)}
+.app .form input{background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--text);transition:box-shadow .18s ease,border-color .18s ease}
+.app .form input:focus{outline:none;box-shadow:0 4px 20px rgba(124,58,237,0.12);border-color:var(--accent)}
+.app .form button{background:var(--accent);transition:transform .12s ease,box-shadow .12s ease}
+.app .form button:hover{transform:translateY(-1px);box-shadow:0 8px 26px rgba(124,58,237,0.12)}
+.todo-item{border-top:1px solid rgba(255,255,255,0.03);animation:fadeInUp .22s ease both;transition:background .12s ease,transform .12s ease}
+.todo-item:hover{background:rgba(255,255,255,0.01);transform:translateY(-2px)}
+.todo-item .delete{color:var(--muted);transition:color .12s ease}
+.todo-item .delete:hover{color:#fff}
+.empty{color:var(--muted)}
+.theme{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text);padding:6px 8px;border-radius:6px;cursor:pointer}
+
+.app.dark{ /* compatibility class in case both styles loaded */ }
